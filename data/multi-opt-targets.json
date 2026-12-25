@@ -3142,6 +3142,1132 @@
       ]
     },
     {
+      "characterKey": "Anastasya",
+      "sheetKey": "Anastasya",
+      "targets": [
+        {
+          "isEmpty": true,
+          "key": "lunarcharged_dmg_",
+          "label": {
+            "en": "moonsign.lunarcharged_dmg_"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "moonsign",
+            "lunarcharged_dmg_"
+          ],
+          "section": "moonsign",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "lunarbloom_dmg_",
+          "label": {
+            "en": "moonsign.lunarbloom_dmg_"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "moonsign",
+            "lunarbloom_dmg_"
+          ],
+          "section": "moonsign",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "lunarcrystallize_dmg_",
+          "label": {
+            "en": "moonsign.lunarcrystallize_dmg_"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "moonsign",
+            "lunarcrystallize_dmg_"
+          ],
+          "section": "moonsign",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "superconduct",
+          "label": {
+            "en": "superconduct_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "superconduct"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "superconduct"
+        },
+        {
+          "isEmpty": false,
+          "key": "shattered",
+          "label": {
+            "en": "shattered_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "shattered"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "shattered"
+        },
+        {
+          "isEmpty": true,
+          "key": "overloaded",
+          "label": {
+            "en": "overloaded_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "overloaded"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "overloaded"
+        },
+        {
+          "isEmpty": true,
+          "key": "electrocharged",
+          "label": {
+            "en": "electrocharged_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "electrocharged"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "electrocharged"
+        },
+        {
+          "isEmpty": true,
+          "key": "lunarcharged",
+          "label": {
+            "en": "lunarcharged_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "lunarcharged"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "lunarcharged"
+        },
+        {
+          "isEmpty": true,
+          "key": "burning",
+          "label": {
+            "en": "burning_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "burning"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "burning"
+        },
+        {
+          "isEmpty": true,
+          "key": "bloom",
+          "label": {
+            "en": "bloom_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "bloom"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "bloom"
+        },
+        {
+          "isEmpty": true,
+          "key": "burgeon",
+          "label": {
+            "en": "burgeon_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "burgeon"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "burgeon"
+        },
+        {
+          "isEmpty": true,
+          "key": "hyperbloom",
+          "label": {
+            "en": "hyperbloom_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "hyperbloom"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "hyperbloom"
+        },
+        {
+          "isEmpty": true,
+          "key": "lunarcrystallize",
+          "label": {
+            "en": "lunarcrystallize_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "lunarcrystallize"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "lunarcrystallize"
+        },
+        {
+          "isEmpty": false,
+          "key": "stellarswirl",
+          "label": {
+            "en": "stellarswirl_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "stellarswirl"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "stellarswirl"
+        },
+        {
+          "isEmpty": false,
+          "key": "stellarswirl_vortex1",
+          "label": {
+            "en": "stellarswirl_vortex1_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "stellarswirl_vortex1"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "stellarswirl"
+        },
+        {
+          "isEmpty": false,
+          "key": "stellarswirl_vortex2",
+          "label": {
+            "en": "stellarswirl_vortex2_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "stellarswirl_vortex2"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "stellarswirl"
+        },
+        {
+          "isEmpty": false,
+          "key": "0",
+          "label": {
+            "en": "normal.0"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "normal",
+            "0"
+          ],
+          "section": "normal",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "1",
+          "label": {
+            "en": "normal.1"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "normal",
+            "1"
+          ],
+          "section": "normal",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "2",
+          "label": {
+            "en": "normal.2"
+          },
+          "labelSource": "path",
+          "multi": 2,
+          "path": [
+            "normal",
+            "2"
+          ],
+          "section": "normal",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "3",
+          "label": {
+            "en": "normal.3"
+          },
+          "labelSource": "path",
+          "multi": 3,
+          "path": [
+            "normal",
+            "3"
+          ],
+          "section": "normal",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "4",
+          "label": {
+            "en": "normal.4"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "normal",
+            "4"
+          ],
+          "section": "normal",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "aimed",
+          "label": {
+            "en": "charged.aimed"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "charged",
+            "aimed"
+          ],
+          "section": "charged",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "fullyAimed",
+          "label": {
+            "en": "charged.fullyAimed"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "charged",
+            "fullyAimed"
+          ],
+          "section": "charged",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "dmg",
+          "label": {
+            "en": "plunging.dmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "plunging",
+            "dmg"
+          ],
+          "section": "plunging",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "low",
+          "label": {
+            "en": "plunging.low"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "plunging",
+            "low"
+          ],
+          "section": "plunging",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "high",
+          "label": {
+            "en": "plunging.high"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "plunging",
+            "high"
+          ],
+          "section": "plunging",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "tapDmg",
+          "label": {
+            "en": "skill.tapDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "tapDmg"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "holdDmg",
+          "label": {
+            "en": "skill.holdDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "holdDmg"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "crownDmg",
+          "label": {
+            "en": "skill.crownDmg"
+          },
+          "labelSource": "path",
+          "multi": 2,
+          "path": [
+            "skill",
+            "crownDmg"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "crownRadianceDmg",
+          "label": {
+            "en": "skill.crownRadianceDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "crownRadianceDmg"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "crownScDmg",
+          "label": {
+            "en": "skill.crownScDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "crownScDmg"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "crownSsDmg",
+          "label": {
+            "en": "skill.crownSsDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "crownSsDmg"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spear0",
+          "label": {
+            "en": "skill.spear0"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "spear0"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spearSc0",
+          "label": {
+            "en": "skill.spearSc0"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "spearSc0"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spearSs0",
+          "label": {
+            "en": "skill.spearSs0"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "spearSs0"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spear1",
+          "label": {
+            "en": "skill.spear1"
+          },
+          "labelSource": "path",
+          "multi": 2,
+          "path": [
+            "skill",
+            "spear1"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spearRadiance1",
+          "label": {
+            "en": "skill.spearRadiance1"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "spearRadiance1"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spearSc1",
+          "label": {
+            "en": "skill.spearSc1"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "spearSc1"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spearSs1",
+          "label": {
+            "en": "skill.spearSs1"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "spearSs1"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spear2",
+          "label": {
+            "en": "skill.spear2"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "spear2"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spearSc2",
+          "label": {
+            "en": "skill.spearSc2"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "spearSc2"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spearSs2",
+          "label": {
+            "en": "skill.spearSs2"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "spearSs2"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spear3",
+          "label": {
+            "en": "skill.spear3"
+          },
+          "labelSource": "path",
+          "multi": 3,
+          "path": [
+            "skill",
+            "spear3"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spearRadiance3",
+          "label": {
+            "en": "skill.spearRadiance3"
+          },
+          "labelSource": "path",
+          "multi": 2,
+          "path": [
+            "skill",
+            "spearRadiance3"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spearSc3",
+          "label": {
+            "en": "skill.spearSc3"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "spearSc3"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spearSs3",
+          "label": {
+            "en": "skill.spearSs3"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "spearSs3"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spear4",
+          "label": {
+            "en": "skill.spear4"
+          },
+          "labelSource": "path",
+          "multi": 3,
+          "path": [
+            "skill",
+            "spear4"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spearRadiance4",
+          "label": {
+            "en": "skill.spearRadiance4"
+          },
+          "labelSource": "path",
+          "multi": 2,
+          "path": [
+            "skill",
+            "spearRadiance4"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spearSc4",
+          "label": {
+            "en": "skill.spearSc4"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "spearSc4"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "spearSs4",
+          "label": {
+            "en": "skill.spearSs4"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "spearSs4"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "newWorldDmg",
+          "label": {
+            "en": "burst.newWorldDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "newWorldDmg"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "crownAddlScDmg",
+          "label": {
+            "en": "burst.crownAddlScDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "crownAddlScDmg"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "crownAddlSsDmg",
+          "label": {
+            "en": "burst.crownAddlSsDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "crownAddlSsDmg"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "triumphScDmg",
+          "label": {
+            "en": "burst.triumphScDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "triumphScDmg"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "triumphSsDmg",
+          "label": {
+            "en": "burst.triumphSsDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "triumphSsDmg"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "evernightScDmg",
+          "label": {
+            "en": "burst.evernightScDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "evernightScDmg"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "evernightSsDmg",
+          "label": {
+            "en": "burst.evernightSsDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "evernightSsDmg"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "doomDmg",
+          "label": {
+            "en": "burst.doomDmg"
+          },
+          "labelSource": "path",
+          "multi": 5,
+          "path": [
+            "burst",
+            "doomDmg"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "doomSc0",
+          "label": {
+            "en": "burst.doomSc0"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "doomSc0"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "doomSs0",
+          "label": {
+            "en": "burst.doomSs0"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "doomSs0"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "doomSc1",
+          "label": {
+            "en": "burst.doomSc1"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "doomSc1"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "doomSs1",
+          "label": {
+            "en": "burst.doomSs1"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "doomSs1"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "doomSc2",
+          "label": {
+            "en": "burst.doomSc2"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "doomSc2"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "doomSs2",
+          "label": {
+            "en": "burst.doomSs2"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "doomSs2"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "triumphScDmg",
+          "label": {
+            "en": "constellation6.triumphScDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "constellation6",
+            "triumphScDmg"
+          ],
+          "section": "constellation6",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "triumphSsDmg",
+          "label": {
+            "en": "constellation6.triumphSsDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "constellation6",
+            "triumphSsDmg"
+          ],
+          "section": "constellation6",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "doomScDmg",
+          "label": {
+            "en": "constellation6.doomScDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "constellation6",
+            "doomScDmg"
+          ],
+          "section": "constellation6",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "doomSsDmg",
+          "label": {
+            "en": "constellation6.doomSsDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "constellation6",
+            "doomSsDmg"
+          ],
+          "section": "constellation6",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "burstArcaneProjectionDmg",
+          "label": {
+            "en": "nicole.burstArcaneProjectionDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "nicole",
+            "burstArcaneProjectionDmg"
+          ],
+          "section": "nicole",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "c1ArcaneProjectionUnityDmg",
+          "label": {
+            "en": "nicole.c1ArcaneProjectionUnityDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "nicole",
+            "c1ArcaneProjectionUnityDmg"
+          ],
+          "section": "nicole",
+          "unit": null,
+          "variant": null
+        }
+      ]
+    },
+    {
       "characterKey": "AratakiItto",
       "sheetKey": "AratakiItto",
       "targets": [
@@ -13549,6 +14675,700 @@
           ],
           "section": "passive2",
           "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "burstArcaneProjectionDmg",
+          "label": {
+            "en": "nicole.burstArcaneProjectionDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "nicole",
+            "burstArcaneProjectionDmg"
+          ],
+          "section": "nicole",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "c1ArcaneProjectionUnityDmg",
+          "label": {
+            "en": "nicole.c1ArcaneProjectionUnityDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "nicole",
+            "c1ArcaneProjectionUnityDmg"
+          ],
+          "section": "nicole",
+          "unit": null,
+          "variant": null
+        }
+      ]
+    },
+    {
+      "characterKey": "Danica",
+      "sheetKey": "Danica",
+      "targets": [
+        {
+          "isEmpty": true,
+          "key": "lunarcharged_dmg_",
+          "label": {
+            "en": "moonsign.lunarcharged_dmg_"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "moonsign",
+            "lunarcharged_dmg_"
+          ],
+          "section": "moonsign",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "lunarbloom_dmg_",
+          "label": {
+            "en": "moonsign.lunarbloom_dmg_"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "moonsign",
+            "lunarbloom_dmg_"
+          ],
+          "section": "moonsign",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "lunarcrystallize_dmg_",
+          "label": {
+            "en": "moonsign.lunarcrystallize_dmg_"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "moonsign",
+            "lunarcrystallize_dmg_"
+          ],
+          "section": "moonsign",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "overloaded",
+          "label": {
+            "en": "overloaded_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "overloaded"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "overloaded"
+        },
+        {
+          "isEmpty": false,
+          "key": "electrocharged",
+          "label": {
+            "en": "electrocharged_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "electrocharged"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "electrocharged"
+        },
+        {
+          "isEmpty": false,
+          "key": "lunarcharged",
+          "label": {
+            "en": "lunarcharged_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "lunarcharged"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "lunarcharged"
+        },
+        {
+          "isEmpty": false,
+          "key": "superconduct",
+          "label": {
+            "en": "superconduct_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "superconduct"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "superconduct"
+        },
+        {
+          "isEmpty": false,
+          "key": "shattered",
+          "label": {
+            "en": "shattered_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "shattered"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "shattered"
+        },
+        {
+          "isEmpty": false,
+          "key": "hyperbloom",
+          "label": {
+            "en": "hyperbloom_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "hyperbloom"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "hyperbloom"
+        },
+        {
+          "isEmpty": true,
+          "key": "burning",
+          "label": {
+            "en": "burning_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "burning"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "burning"
+        },
+        {
+          "isEmpty": true,
+          "key": "bloom",
+          "label": {
+            "en": "bloom_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "bloom"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "bloom"
+        },
+        {
+          "isEmpty": true,
+          "key": "burgeon",
+          "label": {
+            "en": "burgeon_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "burgeon"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "burgeon"
+        },
+        {
+          "isEmpty": true,
+          "key": "lunarcrystallize",
+          "label": {
+            "en": "lunarcrystallize_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "lunarcrystallize"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "lunarcrystallize"
+        },
+        {
+          "isEmpty": true,
+          "key": "stellarswirl",
+          "label": {
+            "en": "stellarswirl_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "stellarswirl"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "stellarswirl"
+        },
+        {
+          "isEmpty": true,
+          "key": "stellarswirl_vortex1",
+          "label": {
+            "en": "stellarswirl_vortex1_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "stellarswirl_vortex1"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "stellarswirl"
+        },
+        {
+          "isEmpty": true,
+          "key": "stellarswirl_vortex2",
+          "label": {
+            "en": "stellarswirl_vortex2_hit"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "reaction",
+            "stellarswirl_vortex2"
+          ],
+          "section": "reaction",
+          "unit": "",
+          "variant": "stellarswirl"
+        },
+        {
+          "isEmpty": false,
+          "key": "0",
+          "label": {
+            "en": "normal.0"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "normal",
+            "0"
+          ],
+          "section": "normal",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "1",
+          "label": {
+            "en": "normal.1"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "normal",
+            "1"
+          ],
+          "section": "normal",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "2",
+          "label": {
+            "en": "normal.2"
+          },
+          "labelSource": "path",
+          "multi": 2,
+          "path": [
+            "normal",
+            "2"
+          ],
+          "section": "normal",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "3",
+          "label": {
+            "en": "normal.3"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "normal",
+            "3"
+          ],
+          "section": "normal",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "spinningDmg",
+          "label": {
+            "en": "charged.spinningDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "charged",
+            "spinningDmg"
+          ],
+          "section": "charged",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "finalDmg",
+          "label": {
+            "en": "charged.finalDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "charged",
+            "finalDmg"
+          ],
+          "section": "charged",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "dmg",
+          "label": {
+            "en": "plunging.dmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "plunging",
+            "dmg"
+          ],
+          "section": "plunging",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "low",
+          "label": {
+            "en": "plunging.low"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "plunging",
+            "low"
+          ],
+          "section": "plunging",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "high",
+          "label": {
+            "en": "plunging.high"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "plunging",
+            "high"
+          ],
+          "section": "plunging",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "skillDmg",
+          "label": {
+            "en": "skill.skillDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "skillDmg"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "coordDmg",
+          "label": {
+            "en": "skill.coordDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "coordDmg"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "anchor0",
+          "label": {
+            "en": "skill.anchor0"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "anchor0"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "anchor1",
+          "label": {
+            "en": "skill.anchor1"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "anchor1"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "anchor2",
+          "label": {
+            "en": "skill.anchor2"
+          },
+          "labelSource": "path",
+          "multi": 2,
+          "path": [
+            "skill",
+            "anchor2"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "anchor3",
+          "label": {
+            "en": "skill.anchor3"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "anchor3"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "protectDmg",
+          "label": {
+            "en": "skill.protectDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "protectDmg"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": "stellarconduct"
+        },
+        {
+          "isEmpty": false,
+          "key": "purgeDmg",
+          "label": {
+            "en": "skill.purgeDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "purgeDmg"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": "stellarconduct"
+        },
+        {
+          "isEmpty": false,
+          "key": "skillShield",
+          "label": {
+            "en": "skill.skillShield"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "skillShield"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "skillShield_electro",
+          "label": {
+            "en": "skill.skillShield_electro"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "skill",
+            "skillShield_electro"
+          ],
+          "section": "skill",
+          "unit": null,
+          "variant": "electro"
+        },
+        {
+          "isEmpty": false,
+          "key": "hit1Dmg",
+          "label": {
+            "en": "burst.hit1Dmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "hit1Dmg"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "hit1StellarDmg",
+          "label": {
+            "en": "burst.hit1StellarDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "hit1StellarDmg"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "hit234Dmg",
+          "label": {
+            "en": "burst.hit234Dmg"
+          },
+          "labelSource": "path",
+          "multi": 3,
+          "path": [
+            "burst",
+            "hit234Dmg"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": false,
+          "key": "hit5Dmg",
+          "label": {
+            "en": "burst.hit5Dmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "hit5Dmg"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "hit5StellarDmg",
+          "label": {
+            "en": "burst.hit5StellarDmg"
+          },
+          "labelSource": "path",
+          "multi": null,
+          "path": [
+            "burst",
+            "hit5StellarDmg"
+          ],
+          "section": "burst",
+          "unit": null,
+          "variant": null
+        },
+        {
+          "isEmpty": true,
+          "key": "burstGuard_atk",
+          "label": {
+            "en": "atk"
+          },
+          "labelSource": "info.path",
+          "multi": null,
+          "path": [
+            "burst",
+            "burstGuard_atk"
+          ],
+          "section": "burst",
+          "unit": "",
           "variant": null
         },
         {
